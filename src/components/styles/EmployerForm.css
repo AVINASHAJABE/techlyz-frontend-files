@@ -1,0 +1,238 @@
+/* Global Styles */
+body {
+  background-color: white;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  position: relative;
+}
+
+label {
+  color: grey;
+}
+
+/* Wrapper to hold form and image */
+.form-wrapperr {
+  display: flex;
+  justify-content: space-around;
+  
+  min-height: 100vh; /* Allows height to expand if needed */
+  width: 100%;
+ 
+  background-color: white;
+  box-sizing: border-box; /* Prevents overflow caused by padding */
+  overflow: auto; /* Enables scrolling if form is too long */
+  
+}
+
+
+
+/* Form Container */
+.form-container {
+  flex: 2;
+  max-width: 500px;
+  padding: 30px;
+  padding-top: 10px;
+  min-width: 320px;
+  /* position: relative; */
+  background: white;
+}
+
+/* Form Title */
+.form-title {
+  text-align: center;
+  font-size: 1.8rem;
+  color: #000000;
+  margin-bottom: 30px;
+  font-weight: bold;
+  margin-top: 30px;
+}
+
+/* Form Group */
+.form-group {
+  width: 100%;
+  margin-bottom: 18px;
+  box-sizing: border-box;
+}
+
+/* Input Fields */
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 1rem;
+  display: block;
+  box-sizing: border-box;
+  background: transparent;
+  margin-top: 5px;
+}
+
+/* Input Focus Effect */
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #6c757d;
+  outline: none;
+  box-shadow: inset 0 0 5px rgba(166, 175, 183, 0.5);
+}
+
+/* Row Styling */
+.row {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+  flex-wrap: wrap;
+}
+
+.row div {
+  flex: 1;
+  min-width: 140px;
+}
+
+/* Submit Button */
+.submit-button {
+  width: 100%;
+  padding: 14px;
+  background: #007bff;
+  color: white;
+  border: none;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+  border-radius: 10px;
+}
+
+.submit-button:hover {
+  background: #0056b3;
+  transform: translateY(-2px);
+}
+
+/* Checkbox Group */
+.checkbox-group {
+  display: flex;
+  align-items: left;
+  justify-content: left;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.checkbox-group input {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+.checkbox-group label {
+  color: grey;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.checkbox-group a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.checkbox-group a:hover {
+  text-decoration: underline;
+}
+
+.errorr {
+  color: red;
+  font-size: 0.8rem;
+  margin-top: 4px;
+  padding: 0px;
+}
+
+
+.image-container {
+  position: sticky;
+  top: 100px;
+  flex: 1;
+  max-width:  300px;
+  height: 400px;
+  object-fit: contain;
+   /* Needed for absolute positioning of overlay */
+  /* margin-top: 100px; */
+  border: solid 1px #4272E8;
+  box-shadow: inset 0 0 5px rgba(166, 175, 183, 0.5);
+  border-radius: 25px;
+  
+}
+
+.remember-me{
+
+  margin-bottom: 20px;
+}
+
+
+
+.below-image-container {
+  width: 100%;
+  text-align: center; /* Center the image if needed */
+  margin-top: 20px; /* Adjust spacing from the above section */
+  position: absolute;
+  bottom: -450px;
+  border-radius: 20px;
+  background-color: #0000ff;
+}
+
+.below-image-container img {
+  width: 100%; /* Make the image fully responsive */
+  height: 400px; /* Maintain aspect ratio */
+  display: block; /* Removes extra space below image */
+  object-fit: cover;
+  border-radius: 20px;
+  
+}
+
+
+
+
+/* Dark overlay */
+.image-container::before {
+
+}
+
+/* Overlay text */
+.overlay-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-size: 1rem;
+  font-weight: bold;
+  text-align: center;
+  z-index: 2; /* Places text above the dark overlay */
+  width: 80%;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+  .form-wrapper {
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 20px; 
+  }
+
+  .form-container {
+    width: 100%;
+    max-width: 500px;
+  }
+
+  .image-container {
+    display: none;
+  }
+}
+
+
+@media (max-width: 786px){
+  .form-container{
+    width: 50%;
+  }
+  
+}

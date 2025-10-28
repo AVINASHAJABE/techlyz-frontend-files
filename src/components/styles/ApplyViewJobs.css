@@ -1,0 +1,140 @@
+.view-job-wrapper {
+  padding: 2rem;
+  display: flex;
+  justify-content: space-between;
+  
+}
+
+.dumdum {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+
+
+.dumdum label{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.back-button {
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+.back-button:hover {
+  background-color: #0056b3;
+}
+
+.interest-section {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.interest-section p {
+  margin: 0;
+  font-size: 16px;
+}
+
+.interest-section label {
+  display: flex;
+  align-items: center;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.interest-section input {
+  margin-right: 8px;
+}
+
+.job-card1 {
+  background: #ffffff;
+  padding: 2rem;
+  width: 100%;
+  max-width: 700px;
+}
+
+@media (max-width: 786px) {
+  .job-card1{
+    max-width: 250px;
+  }
+}
+
+.jobbcaaard{
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  min-width: 70%;
+  border-radius: 12px;
+}
+
+
+
+.apply-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 1rem;
+}
+
+.job-header{
+  
+    border: solid 1px blue;
+    border-radius: 20px;
+    padding: 10px 10px;
+    
+}
+
+.job-header h1{
+  color: rgb(255, 182, 47);
+}
+
+.apply-logo img {
+  width: 24px;
+  height: 24px;
+}
+
+.job-role {
+  font-size: 24px;
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+.job-info p {
+  margin: 8px 0;
+  font-size: 16px;
+  color: #555;
+}
+
+.skills-section {
+  margin-top: 1rem;
+}
+
+.skills-list {
+  margin-top: 0.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.skill-badge {
+  border-radius: 20px;
+  padding: 5px  !important;
+  font-size: 14px;
+  color: #333;
+  margin: 1px;
+}
+
+.walkinheader{
+  margin-bottom: unset;
+  border-bottom: unset;
+  text-align: center;
+}

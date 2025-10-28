@@ -1,0 +1,146 @@
+.Jobsbyfilter{
+    padding: 10px;
+    padding-top: 10px;
+    /* background: #fff; White background for the card */
+    border-radius: 12px; /* Rounded corners for a softer look */
+    /* box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);  */
+    max-width: 850px; /* Adjust width for a better layout */
+    /* margin: 20px auto; Centers the card */
+    margin-left: 20px;
+}
+.navbar-copy {
+    display: flex;
+    width: 40%;
+    background-color: #f4f4f4;
+    border-bottom: solid 1px rgb(236, 234, 234);
+    justify-content: left;
+  }
+  
+  .navbar-copy button {
+    flex: 1; /* Equal width tabs */
+    padding: 15px;
+    text-align: center;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    
+    border: none;
+    background-color: white;
+     /* Lighter, modern shade */
+    /* transition: background-color 0.3s ease, color 0.3s ease, transform 0.2s ease; */
+    
+}
+
+.navbar-copy button:hover {
+    color: #4272E8;
+}
+
+.navbar-copy button.active-copy {
+    color: #4272E8;
+    border-bottom: solid 2px #4272E8;
+}
+
+  .content-copy {
+    padding: 0px;
+    
+    font-size: 18px;
+    color: #333;
+  }
+
+  /* .jobsbyfilter-container{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 20px 10px;
+    justify-content: space-evenly;
+  } */
+
+  .jobsbyfilter-wrapper{
+    display: flex;
+    flex-direction: column;
+  }
+  .Jobsbyfilter-wrapper h3{
+    padding-left: 32px;
+  }
+ /* .card2-newfilter{
+  width: 200px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); 
+  padding: 20px;
+  border-radius: 10px;
+
+ } */
+
+ .card2-newfilter img{
+  width: 100%;
+  
+ }
+
+/* Responsive for navbar (if uncommented later) */
+.navbar-copy {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+  max-width: 850px;
+  margin: auto;
+}
+
+.navbar-copy button {
+  flex: 1 1 100px; /* Allow buttons to shrink */
+  min-width: 100px;
+}
+
+/* Optional: responsive content-padding */
+.content-copy {
+  padding: 10px;
+}
+
+
+
+@media (max-width: 480px) {
+  .card2-jobsfilter img {
+    height: 160px;
+  }
+}
+
+/* Base styling */
+.jobsbyfilter-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 20px 10px;
+  justify-content: space-evenly;
+  flex-wrap: wrap; /* fallback for larger screens */
+}
+
+/* Card styling */
+.card2-newfilter {
+  width: 200px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); 
+  padding: 20px;
+  border-radius: 10px;
+  flex-shrink: 0; /* important for horizontal scroll */
+}
+
+/* Horizontal scroll for small screens */
+@media (max-width: 768px) {
+  .jobsbyfilter-container {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    justify-content: flex-start; /* align cards to the left */
+  }
+
+  .jobsbyfilter-container::-webkit-scrollbar {
+    height: 6px;
+  }
+
+  .jobsbyfilter-container::-webkit-scrollbar-thumb {
+    background-color: rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+  }
+
+  .jobsbyfilter-container img {
+    width: 100%; /* ensure images resize within cards */
+    height: auto;
+  }
+}
+

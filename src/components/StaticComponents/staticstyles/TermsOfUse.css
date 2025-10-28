@@ -1,0 +1,349 @@
+p{
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.terms-addpages-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0px 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+.terms-addpages-header {
+    text-align: center;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #e1e1e1;
+}
+
+.terms-addpages-title {
+    font-size: 28px;
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+.terms-addpages-subtitle {
+    font-size: 16px;
+    color: #7f8c8d;
+}
+
+.terms-addpages-section {
+    margin-bottom: 25px;
+}
+
+.terms-addpages-section-title {
+    font-size: 20px;
+    color: #3498db;
+    margin-bottom: 15px;
+    padding-bottom: 5px;
+    border-bottom: 1px solid #eee;
+}
+
+.terms-addpages-subsection {
+    margin-left: 15px;
+    margin-bottom: 20px;
+}
+
+.terms-addpages-subsection-title {
+    font-size: 18px;
+    color: #2c3e50;
+    margin-bottom: 10px;
+}
+
+.terms-addpages-list {
+    padding-left: 20px;
+    margin-bottom: 15px;
+}
+
+.terms-addpages-list li {
+    margin-bottom: 8px;
+}
+
+.terms-addpages-note {
+    background-color: #f8f9fa;
+    padding: 15px;
+    border-left: 4px solid #3498db;
+    margin: 20px 0;
+    font-size: 15px;
+}
+
+.terms-addpages-footer {
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #e1e1e1;
+    text-align: center;
+    font-size: 14px;
+    color: #7f8c8d;
+}
+
+
+.terms-addpages-contact {
+    margin-top: 15px;
+    padding: 15px;
+    background-color: #f8f9fa;
+    border-radius: 5px;
+}
+
+.terms-addpages-contact-method {
+    margin: 15px 0;
+    padding-left: 10px;
+    border-left: 3px solid #3498db;
+}
+
+.terms-addpages-contact a {
+    color: #3498db;
+    text-decoration: none;
+}
+
+.terms-addpages-contact a:hover {
+    text-decoration: underline;
+}
+
+
+
+.terms-addpages-joinus {
+    background-color: #f5f9fc;
+    padding: 20px;
+    border-radius: 5px;
+    border-left: 4px solid #3498db;
+    margin: 20px 0;
+}
+
+.terms-addpages-benefits {
+    margin: 15px 0;
+    padding-left: 20px;
+}
+
+.terms-addpages-benefits li {
+    margin-bottom: 10px;
+    position: relative;
+    padding-left: 10px;
+}
+
+.terms-addpages-cta {
+    background-color: #e8f4fc;
+    padding: 15px;
+    border-radius: 5px;
+    text-align: center;
+    margin-top: 20px;
+    font-weight: 500;
+}
+
+.terms-addpages-cta a {
+    color: #3498db;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.terms-addpages-cta a:hover {
+    text-decoration: underline;
+}
+
+
+.terms-addpages-interview {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.terms-addpages-discipline {
+    margin-bottom: 30px;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 5px;
+    border-left: 4px solid #3498db;
+}
+
+.terms-addpages-topics {
+    margin: 15px 0;
+    line-height: 1.7;
+}
+
+.terms-addpages-examples {
+    margin: 20px 0;
+    padding: 15px;
+    background-color: #f0f7fd;
+    border-radius: 5px;
+}
+
+.terms-addpages-tip {
+    padding: 12px;
+    background-color: #e8f5e9;
+    border-radius: 5px;
+    margin-top: 15px;
+    font-size: 15px;
+}
+
+.terms-addpages-common-tips {
+    margin-top: 30px;
+    padding: 20px;
+    background-color: #f5f5f5;
+    border-radius: 5px;
+    border-top: 2px solid #3498db;
+}
+
+.terms-addpages-discipline h3 {
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+
+.terms-addpages-list li {
+    margin-bottom: 10px;
+    position: relative;
+    padding-left: 5px;
+}
+
+
+
+
+/* Add these to your existing CSS */
+.terms-addpages-table {
+    width: 100%;
+    overflow-x: auto;
+    margin: 15px 0;
+  }
+  
+  .terms-addpages-table table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0;
+  }
+  
+  .terms-addpages-table th,
+  .terms-addpages-table td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: left;
+  }
+  
+  .terms-addpages-table th {
+    background-color: #f5f5f5;
+    font-weight: 600;
+  }
+  
+  .terms-addpages-table tr:nth-child(even) {
+    background-color: #f9f9f9;
+  }
+
+  /* Aptitude Test Specific Styles */
+.aptitude-topic {
+    margin-bottom: 30px;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 5px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  }
+  
+  .aptitude-topic-title {
+    color: #2c3e50;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #eaeaea;
+    padding-bottom: 8px;
+  }
+  
+  .aptitude-subtopic {
+    margin: 20px 0;
+    padding-left: 15px;
+    border-left: 3px solid #3498db;
+  }
+  
+  .aptitude-subtopic-title {
+    color: #2980b9;
+    margin-bottom: 10px;
+  }
+  
+  .aptitude-example {
+    background-color: #f8f9fa;
+    padding: 15px;
+    border-radius:
+     5px;
+    margin: 15px 0;
+  }
+  
+  .aptitude-example-title {
+    color: #16a085;
+    font-size: 16px;
+    margin-bottom: 10px;
+  }
+  
+  .aptitude-question {
+    font-weight: 500;
+    margin: 10px 0;
+    color: #34495e;
+  }
+  
+  .aptitude-options {
+    margin: 10px 0;
+    padding-left: 20px;
+  }
+  
+  .aptitude-options li {
+    margin-bottom: 5px;
+  }
+  
+  .aptitude-answer {
+    font-weight: 600;
+    color: #27ae60;
+    margin: 10px 0;
+  }
+  
+  .aptitude-explanation {
+    background-color: #e8f4f8;
+    padding: 12px;
+    border-radius: 5px;
+    margin-top: 10px;
+  }
+  
+  .aptitude-explanation h5,
+  .aptitude-explanation h6 {
+    color: #2980b9;
+    margin-bottom: 8px;
+  }
+  
+  .aptitude-explanation p {
+    margin: 5px 0;
+  }
+
+
+
+
+  /* Use all the existing terms-addpages classes from your previous CSS */
+/* Add these additional styles for the GD component */
+
+.gd-participant {
+    padding: 12px;
+    margin: 10px 0;
+    background-color: #f8f9fa;
+    border-left: 3px solid #3498db;
+    border-radius: 4px;
+  }
+  
+  .gd-participant:nth-child(even) {
+    background-color: #f0f7fd;
+    border-left-color: #2ecc71;
+  }
+  
+  /* Responsive adjustments */
+  @media (max-width: 768px) {
+    .gd-participant {
+      padding: 10px;
+      font-size: 14px;
+    }
+  }
+
+
+@media (max-width: 768px) {
+    .terms-addpages-container {
+        padding: 20px 15px;
+    }
+    
+    .terms-addpages-title {
+        font-size: 24px;
+    }
+    
+    .terms-addpages-section-title {
+        font-size: 18px;
+    }
+}

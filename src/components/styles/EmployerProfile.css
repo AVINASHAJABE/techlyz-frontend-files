@@ -1,0 +1,358 @@
+/* .text-editor {
+    padding: 10px;
+    border: 1px solid #ddd;
+    min-height: 100px;
+    border-radius: 5px;
+    background: white;
+    outline: none;
+  }
+  
+  .text-editor-modal {
+    padding: 10px;
+    border: 1px solid #ccc;
+    min-height: 150px;
+    border-radius: 5px;
+    background: #fff;
+    outline: none;
+  }
+  
+  .toolbar {
+    display: flex;
+    gap: 5px;
+    margin-bottom: 10px;
+  }
+  
+  .toolbar button {
+    background: #eee;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    font-size: 14px;
+    border-radius: 3px;
+  }
+  
+  .toolbar button:hover {
+    background: #ddd;
+  }
+
+  .input-field {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+  
+  .save-section {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    margin-left: 800px;
+    
+  }
+  
+  .save-button {
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+  }
+  
+  .save-button:hover {
+    background-color: #0056b3;
+  }
+  
+  .page-container-employer{
+    display: flex;
+    background-color: #f9f9f9;
+    justify-content: space-around;
+    padding: 20px;
+  }
+
+  .secondsection{
+    width: 70%;
+  }
+
+  
+  
+
+  .left-section1{
+    width: 19%;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    background-color: rgb(51,51,51);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.1);
+    position: relative;
+  }
+ */
+
+ /* === Layout === */
+
+ .middle1-section{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  gap: 20px;
+}
+
+.page-container-employer {
+  display: flex;
+  /* flex-direction: column; */
+  background-color: #f5f6fa;
+  font-family: "Segoe UI", sans-serif;
+  min-height: 100vh;
+  padding: 20px;
+  gap: 20px;
+  
+}
+
+@media (max-width: 786px){
+  .page-container-employer{
+    display: flex;
+    flex-direction: column;
+    
+  }
+}
+
+/* === Sidebar === */
+.left-section1 {
+  /* min-width: 250px; */
+  background-color: #4272E8;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+
+}
+
+.profile-pic {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 0 auto;
+  display: block;
+  border: 2px solid #ccc;
+}
+
+.tabsection {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.tab-button {
+  padding: 10px 15px;
+  background-color: #eee;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.2s ease;
+}
+
+.tab-button:hover {
+  background-color: #ddd;
+}
+
+/* === Right Section === */
+.secondsection {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+@media (max-width: 786px){
+  
+
+  
+}
+
+/* === Full Profile Card === */
+.card-full-profile {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.card-full-profile h2 {
+  margin-bottom: 15px;
+  font-size: 22px;
+}
+
+.profile-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.profile-list li {
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+.profile-list a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.company-details-preview {
+  padding: 10px;
+  background: #f9f9f9;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+/* === Small Editable Cards === */
+.card-small-seeker {
+  background-color: #fff;
+  padding: 16px 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  position: relative;
+}
+
+.editbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.editbar h3 {
+  font-size: 18px;
+  margin: 0;
+}
+
+.edit-icon {
+  cursor: pointer;
+  font-size: 18px;
+  color: #888;
+}
+
+.edit-icon:hover {
+  color: #000;
+}
+
+/* === Text Editor === */
+.toolbar {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.toolbar-btn {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 5px;
+  background-color: #eee;
+  cursor: pointer;
+}
+
+.toolbar-btn:hover {
+  background-color: #ddd;
+}
+
+.text-editor {
+  min-height: 120px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background-color: #fff;
+  outline: none;
+}
+
+/* === Save Button Section === */
+.save-section {
+  text-align: right;
+}
+
+.save-button {
+  background-color: #4caf50;
+  color: white;
+  padding: 10px 16px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.save-button:hover {
+  background-color: #45a049;
+}
+
+/* === Modal === */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.4);
+  z-index: 9;
+}
+
+.modalEmp {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: white;
+  padding: 30px;
+  border-radius: 12px;
+  z-index: 10;
+  width: 400px;
+  /* min-width: 200px; */
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+
+@media (max-width: 786px){
+  .modalEmp{
+    width: unset;
+    min-width: 200px;
+  }
+}
+
+.modal-title {
+  margin-bottom: 15px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.input-field {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}
+
+.button-groupEmp {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.add-profile-btn-employment {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  background-color: #007bff;
+  color: white;
+}
+
+.add-profile-btn-employment:hover {
+  background-color: #0056b3;
+}
+

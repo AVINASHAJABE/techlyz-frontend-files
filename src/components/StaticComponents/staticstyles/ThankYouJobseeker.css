@@ -1,0 +1,64 @@
+/* ThankYouPage.css */
+.thank-you-container {
+    max-width: 600px;
+    margin: 2rem auto;
+    padding: 2rem;
+    text-align: center;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+.thank-you-container h1 {
+    color: #4272E8; /* Matching your theme color */
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+}
+
+.thank-you-container p {
+    color: #555;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+}
+
+/* Success animation (optional) */
+.checkmark {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 1.5rem;
+    border-radius: 50%;
+    background: #e8f4ff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.checkmark svg {
+    width: 40px;
+    height: 40px;
+    fill: #4272E8;
+}
+
+/* Button to return home (optional) */
+.home-button {
+    background: #4272E8;
+    color: white;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    font-size: 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.home-button:hover {
+    background: #3159c7;
+}
+
+/* Animation for smooth entry */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}

@@ -1,0 +1,121 @@
+/* Apply View Jobs CSS */
+
+/* General wrapper */
+.view-job-wrapper {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5;
+    min-height: 100vh;
+    padding: 30px;
+  }
+  
+  
+  
+  
+  .job-card1 {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    margin-top: 30px;
+    max-width: 950px;
+    margin: 0 auto;
+  }
+  
+  .job-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+  }
+  
+  .job-header h2 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #2c3e50;
+  }
+  
+  .job-header p {
+    font-size: 18px;
+    color: #7f8c8d;
+  }
+  
+  .job-info {
+    margin-bottom: 30px;
+  }
+  
+  .job-info p {
+    font-size: 18px;
+    color: #333;
+    line-height: 1.6;
+  }
+  
+  .skills-section {
+    margin-top: 25px;
+  }
+  
+  .skills-section p {
+    font-size: 20px;
+    color: #34495e;
+    font-weight: 600;
+    margin-bottom: 10px;
+  }
+  
+  .skills-list {
+    display: flex;
+    gap: 15px;
+  }
+  
+  .skill-badge {
+    background-color: #3498db;
+    color: white;
+    padding: 8px 18px;
+    border-radius: 5px;
+    font-size: 16px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Footer and small sections */
+  .newsletter-footer {
+    font-size: 16px;
+    margin-top: 30px;
+    color: #7f8c8d;
+  }
+  
+  .newsletter-footer h2 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #34495e;
+  }
+  
+  .newsletter-footer .newsletter-date {
+    font-size: 16px;
+    color: #95a5a6;
+  }
+  
+  .view-job-wrapper .no-newsletter {
+    font-size: 18px;
+    color: #e74c3c;
+    text-align: center;
+    margin-top: 40px;
+  }
+  
+  /* Responsive design for smaller devices */
+  @media (max-width: 768px) {
+    .job-card1 {
+      padding: 20px;
+    }
+  
+    .job-header h2 {
+      font-size: 26px;
+    }
+  
+    .interest-section {
+      padding: 15px;
+    }
+  
+    .skills-list {
+      flex-direction: column;
+      gap: 10px;
+    }
+  }
+  

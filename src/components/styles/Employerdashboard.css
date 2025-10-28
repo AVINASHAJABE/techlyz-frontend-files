@@ -1,0 +1,340 @@
+.dashboard-container-employer {
+    display: flex;
+    height: 100wh;
+    background-color: #f9f9f9;
+  }
+  
+  /* Sidebar */
+  .sidebar-employer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 18%;
+    background: #4272E8;
+    color: white;
+    padding: 20px;
+  }
+  
+  .sidebar-employer ul{
+    padding-left: 0px;
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+    font-weight: 700;
+  }
+
+  .sidebar-employer ul li{
+    list-style: none;
+    display: flex;
+    gap: 7px;
+    padding: 10px;
+    cursor: pointer;
+    color: black;
+    align-items: center;
+    background-color: white;
+    border-radius: 10px;
+  }
+
+  .sidebar-employer ul li:hover{
+    background-color: lightblue; 
+  }
+
+  /* Main Content */
+  .main-content-employer {
+    flex: 1;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+  }
+  
+  /* Horizontal Cards - Responsive */
+  .horizontal-card-employer {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 20px;
+    justify-content: center;
+    flex-wrap: wrap; /* Ensures wrapping on smaller screens */
+  }
+  
+  .square-card-employer {
+    width: 190px;
+    height: 190px;
+    background: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    border-radius: 8px;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+    box-sizing: border-box;
+    overflow: hidden;
+  }
+  
+  .square-card-employer img {
+    max-width: 60px;
+    max-height: 60px;
+    object-fit: contain;
+  }
+  
+  .square-card-employer p {
+    color: gray;
+    font-size: large;
+    margin: 0;
+    text-align: center;
+  }
+  
+  .square-card-employer span {
+    font-weight: 900;
+    font-size: xx-large;
+  }
+  
+
+  .sidebarclicks{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+  }
+  
+  /* Vertical Cards */
+  .card-employer {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+  }
+
+  .card-employer-record {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    padding-bottom: 40px;
+  }
+  /* NEW CSS */
+  .profile-details h4 {
+    margin: 5px 0;
+    font-size: 16px;
+    color: black;
+  }
+  
+  .profile-details p {
+    font-size: 14px;
+    color: black;
+  }
+
+  .profile-pic {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background-color: #ccc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: bold;
+    color: #fff;
+    margin-bottom: 10px;
+    object-fit: contain;
+  }
+
+
+
+
+  .postajob-card{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;   
+    background-color: none;
+    padding: 20px 30px;
+    border: solid 0.5px lightgrey;
+    border-radius: 10px;
+  }
+
+  .postajob-card h4{
+    margin: 10px;
+    font-size: large;
+  }
+
+  .postajob-card:hover{
+    background-color: rgb(247, 241, 230);
+    
+    border: solid 1px #4272E8
+  }
+
+  .postajob-card p{
+    margin-bottom: 5px;
+  }
+
+  .post-btn{
+   
+    padding: 10px 20px;
+    background-color: #4272E8;
+    color: white;
+    border: none;
+    font-weight: 800;
+    font-size: large;
+    border-radius: 5px;
+    cursor: pointer;
+
+  }
+
+
+  .record-table-employer {
+    display: grid;
+    gap: 10px;
+    
+  }
+
+  .record-row-employer {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr); 
+    padding: 10px;
+    background: #f0f0f0;
+    text-align: center;
+  }
+
+  .heading-record{
+    display: flex;
+    justify-content: space-between;
+    /* align-items: ; */
+    padding-left: 20px;
+    align-items: center;
+    border-bottom: lightgray;
+  }
+
+  @keyframes blink {
+    0% { opacity: 1; }
+    50% { opacity: 0; }
+    100% { opacity: 1; }
+  }
+
+  .heading-record button{
+    height: 100%;
+    padding: 0px 20px;
+    /* background-color: #4272E8; */
+    background-color: white;
+    color: #4272E8;
+    border: none;
+    font-weight: 800;
+    cursor: pointer;
+    font-size: 20px;
+    animation: blink 1s infinite;
+  }
+  
+  .record-row-employer.header {
+    font-weight: bold;
+    background: lightblue;
+  }
+  
+
+  @media (max-width: 768px) {
+    .dashboard-container-employer {
+      flex-direction: column;
+    }
+  
+   .sidebar-employer{
+    width: 89%;
+   }
+
+   .profile-section{
+    width: unset;
+    max-width: 250px;
+   }
+  
+    .horizontal-card-employer {
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      justify-content: flex-start;
+      -webkit-overflow-scrolling: touch;
+      scroll-behavior: smooth;
+      padding: 1rem 0;
+    }
+  
+    
+    .card-employer{
+      flex-direction: column;
+    }
+
+    .horizontal-card-employer {
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch; /* iOS smooth scroll */
+      scroll-behavior: smooth;
+    }
+  
+    .square-card-employer {
+    
+      flex: 0 0 auto; /* Important for scrollable rows */
+    }
+  }
+
+  .greetings{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin: 0px 50px;
+    align-items: center;
+  }
+  
+  .logout{
+   
+    padding: 10px;
+    background-color: maroon;
+    border: none;
+    border-radius: 6px;
+    color: #f9f9f9;
+    cursor: pointer;
+  }
+
+  @media (max-width: 768px) {
+    .record-table-employer {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+  
+    .record-row-employer {
+      display: flex;
+      flex-direction: column;
+      background: #fff;
+      padding: 1rem;
+      border: 1px solid #ddd;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    }
+  
+    .record-row-employer.header {
+      display: none; /* Hide the table header on mobile */
+    }
+  
+    .record-row-employer > div {
+      display: inline-flex;
+    align-items: flex-start;
+    gap: 0.5rem;
+    padding: 6px 0;
+    text-align: left;
+    width: 100%;
+    }
+  
+    .record-row-employer > div::before {
+      content: attr(data-label);
+    font-weight: bold;
+    color: #444;
+    min-width: 130px;  /* 🟢 Adjust label width */
+    display: inline-block;
+    }
+  
+    .record-row-employer > div select {
+      width: 100%;
+    }
+  }
+
+  

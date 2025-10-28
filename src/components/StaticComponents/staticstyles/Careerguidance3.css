@@ -1,0 +1,25 @@
+.container-civil {
+    max-width: 800px;
+    margin: auto;
+    background: white;
+    margin-top: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+}
+.section-civil {
+    margin-bottom: 20px;
+}
+.section-civil h2 {
+    color: #333;
+}
+.section-civil ul {
+    list-style-type: none;
+    padding: 0;
+}
+.section-civil ul li {
+    background: #e0f7fa;
+    margin: 5px 0;
+    padding: 10px;
+    border-radius: 5px;
+}

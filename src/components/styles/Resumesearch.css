@@ -1,0 +1,204 @@
+/* Page Layout */
+.page-container {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  background-color: #eef1f6; /* Softer background */
+}
+
+
+
+/* Main Search Card */
+.main-card {
+  flex: 2;
+  background: #ffffff;
+  
+  border-radius: 10px;
+  box-shadow: 3px 3px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Job Search Section (Always Visible) */
+.job-search-section {
+  background: #ffffff;
+  padding: 10px;
+  border-radius: 10px;
+  
+  margin-bottom: 15px;
+}
+
+.job-search-title {
+  font-size: 20px;
+  color: white;
+  font-weight: bold;
+  margin-top: 0px;
+  background-color: #4272E8;
+  padding: 10px 0px;
+  padding-left: 10px;
+  border-radius: 10px 10px 0px 0px;
+}
+
+/* Collapsible Sections */
+.collapsible-section {
+  margin-bottom: 15px;
+  border-bottom: 2px solid #ccc;
+  padding-bottom: 10px;
+
+}
+
+/* Section Header */
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  padding: 0px;
+  background: #4272E8;
+  color: white;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: background 0.3s ease-in-out;
+}
+
+.image-containerr{
+  position: sticky;
+  top: 100px;
+  flex: 1;
+  max-width:  600px;
+  max-height: 400px;
+  object-fit: contain;
+   /* Needed for absolute positioning of overlay */
+  /* margin-top: 100px; */
+  border: solid 1px #4272E8;
+  box-shadow: inset 0 0 5px rgba(166, 175, 183, 0.5);
+  border-radius: 25px;
+  background-color: white;
+}
+
+.section-header p{
+  font-size: 20px;
+  color: white;
+  font-weight: bold;
+  margin-top: 0px;
+  
+  padding: 10px 0px;
+  padding-left: 10px;
+  border-radius: 10px 10px 0px 0px;
+}
+
+.section-header:hover {
+  background: rgb(194, 126, 0);
+}
+
+.section-header h3{
+  margin: 0px;
+  color: white;
+}
+
+/* Toggle Button */
+.toggle-button {
+  background: none;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  color: white;
+}
+
+/* Section Content */
+.section-content {
+  padding: 15px;
+  background: #ffffff;
+  border-radius: 6px;
+  box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.1);
+  margin-top: 8px;
+}
+
+/* Labels */
+.section-content label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+  color: rgb(42, 33, 33);
+}
+
+/* Select Dropdowns */
+.section-content select {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background: #f9f9f9;
+  transition: 0.3s ease-in-out;
+}
+
+.section-content select:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+/* Two Dropdowns in One Line */
+.dual-dropdown {
+  display: flex;
+  gap: 15px;
+}
+
+.dropdown-container {
+  flex: 1;
+}
+
+/* Search Button */
+.search-button-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.search-button {
+  background: #007bff;
+  color: white;
+  padding: 12px 25px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease-in-out;
+}
+
+.search-button:hover {
+  background: #0056b3;
+}
+
+/* Right Section with Small Cards */
+.right-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  background-color: white;
+}
+
+.small-card {
+  background: #ffffff;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.1);
+  font-weight: bold;
+  text-align: center;
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.small-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .page-container {
+    flex-direction: column;
+  }
+
+  .dual-dropdown {
+    flex-direction: column;
+  }
+}

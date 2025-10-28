@@ -1,0 +1,88 @@
+p{
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 15px;
+}
+
+
+.aptitude-container {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  max-width: 900px;
+  margin: auto;
+  color: #333;
+  background: #f9f9f9;
+}
+
+.example{
+  font-size: 20px;
+}
+
+h1 {
+  border-bottom: 2px solid #ccc;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+  color: #2c3e50;
+}
+
+section {
+  background: #fff;
+  padding: 20px;
+  margin-bottom: 30px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+h2 {
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+.example {
+  background-color: #f0f0f0;
+  padding: 15px;
+  border-radius: 5px;
+  margin-top: 10px;
+  font-size: 0.95rem;
+}
+
+.tips {
+  list-style: none;
+  padding-left: 0;
+}
+
+.tips li::before {
+  content: "✔ ";
+  color: green;
+  margin-right: 4px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  margin-bottom: 20px;
+}
+
+th, td {
+  padding: 12px;
+  border: 1px solid #ccc;
+  text-align: left;
+}
+
+th {
+  background-color: #f4f4f4;
+  font-weight: 600;
+}
+
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+}
+
+/* Optional: prevent table from shrinking too much */
+.table-responsive table {
+  min-width: 600px; 
+}
+
+
+

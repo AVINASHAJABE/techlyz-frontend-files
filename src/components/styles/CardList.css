@@ -1,0 +1,108 @@
+/* Cards container (allows 5+ per row) */
+.CardList{
+    padding: 40px;
+    margin-top: 10px;
+}
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center; /* Centers the cards */
+    gap: 20px;
+    padding: 20px;
+    max-width: 1200px; /* Limit width for better alignment */
+    margin: 0 auto; /* Center the container */
+    cursor: pointer;
+    flex-direction: row;
+  }
+
+  .CardList h3{
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #333;
+  }
+  
+  /* Individual Card */
+  .custom-card {
+    width: calc(20% - 20px); /* Adjust for 5 cards per row */
+    min-width: 200px; /* Ensures responsiveness */
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease-in-out;
+    background-color: white;
+  }
+
+
+  
+  .custom-card:hover {
+    transform: scale(1.05);
+  }
+  
+  /* Card Image */
+  .card-image {
+    width: 100%;
+    height: 80px;
+    object-fit: contain;
+    margin-top: 10px;
+  }
+  
+  /* Card Content */
+  .card-content {
+    padding: 10px;
+    text-align: center;
+  }
+  
+  .card-title {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    margin-top: 10px;
+  }
+  
+  .card-text {
+    font-size: 14px;
+    color: #555;
+  }
+
+  .advertisements {
+    display: flex;
+    width: max-content; /* Ensure images extend beyond viewport */
+    animation: marquee 45s linear infinite;
+  }
+
+  @keyframes marquee {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%); /* Move by half of the duplicated content */
+    }
+}
+  
+  /* Responsive Breakpoints */
+  @media (max-width: 1200px) {
+    .custom-card {
+      width: calc(25% - 20px); /* 4 cards per row */
+    }
+  }
+  
+  @media (max-width: 992px) {
+    .custom-card {
+      width: calc(33.33% - 20px); /* 3 cards per row */
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .custom-card {
+      width: calc(50% - 20px); /* 2 cards per row */
+    }
+  }
+  
+  @media (max-width: 576px) {
+    .custom-card {
+      width: calc(100% - 20px); /* 1 card per row */
+    }
+  }
+  

@@ -1,0 +1,124 @@
+/* Display Newsletter Styles */
+.newsletter-display-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 24px;
+  }
+  
+  .loading, .no-results, .error {
+    text-align: center;
+    padding: 40px;
+    font-size: 18px;
+    color: #666;
+  }
+  
+  .error {
+    color: #d32f2f;
+  }
+  
+  .filter-section {
+    background: #f5f5f5;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  
+  .filter-group {
+    flex: 1;
+    min-width: 200px;
+  }
+  
+  .clear-filters {
+    padding: 8px 16px;
+    background: #e0e0e0;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    align-self: flex-end;
+  }
+  
+  .clear-filters:hover {
+    background: #d0d0d0;
+  }
+  
+  .newsletters-list {
+    display: grid;
+    gap: 20px;
+  }
+  
+  .newsletter-card {
+    background: white;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  }
+  
+  .newsletter-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+  }
+  
+  .newsletter-title {
+    margin: 0;
+    font-size: 20px;
+    color: #333;
+  }
+  
+  .newsletter-meta {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+
+  }
+  
+  .newsletter-type {
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+  }
+  
+  .newsletter-type.free {
+    background: #e8f5e9;
+    color: #2e7d32;
+  }
+  
+  .newsletter-type.paid {
+    background: #fff8e1;
+    color: #f57f17;
+  }
+  
+  .newsletter-category {
+    padding: 8px 12px;
+    background: #e3f2fd;
+    border-radius: 4px;
+    font-size: 15px;
+    color: #1565c0;
+  }
+  .on-hold {
+    opacity: 0.5;
+    pointer-events: none; /* disables clicks and interactions */
+    background-color: #f0f0f0; /* light grey background */
+  }
+  
+  .newsletter-description {
+    color: #555;
+    line-height: 1.5;
+    margin-bottom: 12px;
+  }
+  
+  .newsletter-footer {
+    font-size: 12px;
+    color: #888;
+    text-align: right;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }

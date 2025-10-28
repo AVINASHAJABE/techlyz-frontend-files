@@ -1,0 +1,250 @@
+p{
+  margin: 0px;
+}
+
+.logo-text{
+  display:flex;
+  align-items: center;
+  gap: 10px;
+  
+}
+
+.logo-text img{
+  margin-bottom: 10px;
+  height: 15px;
+}
+
+.LOGO{
+  width:auto !important;
+  height: 50px;
+  position: absolute;
+  object-fit: cover;
+  top: 2px;
+  right: 2px;
+}
+/* Featured Jobs Section */
+.featured-jobs {
+    padding: 30px;
+    padding-top: 20px;
+    padding-bottom: 0px;
+    background: #f9f9f9;
+    display: flex;
+    flex-direction: column;
+    row-gap: 0px;    
+    margin-bottom: unset;
+  }
+  
+  .skills-text strong {
+  display: inline-block;         /* Needed for text overflow to work */
+  max-width: 200px;              /* Adjust as per layout */
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  vertical-align: middle;
+}
+
+  /* Section Heading */
+  .featured-jobs h3 {
+    font-size: 24px;
+    font-weight: bold;
+    margin-top: 10px;
+    text-align: left;
+    color: #333;
+    margin-bottom: 10px;
+  }
+  
+  /* Job Cards Container */
+  .job-list {  /* Updated to match JSX */
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    justify-content: center;
+  }
+  
+  /* Individual Job Card */
+  .job-cardn {
+    position: relative;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid #ddd;
+    min-width: 260px;
+    display: flex;
+    flex-direction: column;
+    row-gap: 5px;
+    
+  }
+
+  /* .job-cardn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 6px 12px rgba(0, 0, 0, 0.15);
+  } */
+  
+  /* Job Title */
+  .job-cardn h4 {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #222;
+    margin-top: 5px;
+  }
+  
+  /* Company & Location */
+  .job-cardn p {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 10px;
+  }
+  
+  /* Apply Button */
+  .apply-btn {
+    display: inline-block;
+    padding: 12px 16px;
+    background: #4272E8;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: center;
+    
+    border: none;
+    cursor: pointer;
+  }
+  
+  .apply-btn:hover {
+    background: darkblue;
+  }
+  
+ 
+  .view-all-container {
+    text-align: center;
+    
+  }
+
+  .scrollmobile{
+    display: none;
+  }
+  
+  .view-all-btn {
+    background-color: #5c6bc0;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 20px;
+  }
+  
+  .view-all-btn:hover {
+    background-color: #3f51b5;
+  }
+
+  .category-filter {
+    margin: 0px 0;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+
+  }
+  
+  .category-filter select {
+    padding: 8px 12px;
+    font-size: 16px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    width: 32%;
+  }
+
+  @media (max-width: 768px) {
+    
+    
+    .hero {
+      height: auto;
+      padding: 20px;
+    }
+    
+    .hero h2 {
+      font-size: 28px;
+    }
+    
+    .hero p {
+      font-size: 16px;
+    }
+    
+    .search-input {
+      width: 90%;
+    }
+    
+    .carousel img {
+      width: 100%;
+      height: auto;
+    }
+    
+    .featured-jobs {
+      padding: 20px;
+    }
+    
+    
+  }
+
+  @media (max-width: 768px) {
+    .job-list {
+      display: flex !important;
+      flex-direction: row;
+      overflow-x: auto;
+      gap: 16px;
+      padding: 10px;
+      scroll-snap-type: x mandatory;
+      -webkit-overflow-scrolling: touch;
+  
+      width: 100%;
+      white-space: nowrap;
+  
+      /* 💥 Force grow to fit all children */
+      flex-wrap: nowrap;
+    }
+  
+    .job-cardn{
+      flex: 0 0 auto; /* Ensure it doesn’t shrink */
+      width: 80vw; /* Responsive width */
+      scroll-snap-align: start;
+      min-width: 280px;
+      max-width: 300px;
+      
+    }
+
+    .scrollmobile{
+      display: block;
+    }
+
+    .disappearingh3{
+      display: none;
+    }
+  }
+  
+  
+  
+  /* Tablet Styles */
+  @media (max-width: 1024px) {
+    .hero h2 {
+      font-size: 32px;
+    }
+    
+    .hero p {
+      font-size: 18px;
+    } 
+  }
+  
+  .job-cardn button{
+    width: 27%;
+  }
+
+  
+  
+  
+  

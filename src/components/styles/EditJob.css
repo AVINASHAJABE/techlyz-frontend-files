@@ -1,0 +1,29 @@
+.edit-job-container {
+    max-width: 600px;
+    margin: auto;
+    padding: 2rem;
+    background: #f9f9f9;
+    border-radius: 8px;
+  }
+  
+  .edit-job-form label {
+    display: block;
+    margin-bottom: 1rem;
+  }
+  
+  .edit-job-form input,
+  .edit-job-form select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 0.25rem;
+    box-sizing: border-box;
+  }
+  
+  .edit-job-form button {
+    padding: 10px 20px;
+    background-color: #4272e8;
+    color: white;
+    border: none;
+    cursor: pointer;
+  }
+  

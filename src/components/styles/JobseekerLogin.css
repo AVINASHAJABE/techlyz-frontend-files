@@ -1,0 +1,300 @@
+/* Student Login Main Container */
+
+.Jobseeker{
+  display: flex;
+  flex-direction: column;
+}
+
+.advertisement-jobseeker{
+  background-color: #2b86f5; /* Light grey */
+    padding: 20px; /* Some spacing */
+    border-radius: 10px; /* Rounded corners */
+    min-height: 80px; /* Adjust height */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 20px auto;
+    width: 50%;
+}
+
+
+
+.student-login-container {
+  display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    min-height: 60vh; /* Allow content to expand */
+    gap: 20px;
+    background-color: #f4f4f4;
+    overflow: auto; /* Enable scrolling */
+    padding: 20px; /* Prevent content from sticking to edges */
+}
+
+/* Login Form & Image Container */
+.login-container-student {
+  display: flex;
+  flex-direction: row;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  /* box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1); */
+  width: 50%;
+  gap: 20px;
+}
+
+/* Login Form */
+.login-form {
+  flex: 1;
+  text-align: left;
+}
+
+/* Form Title */
+.login-title {
+  font-size: 1.8rem;
+  color: #000;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+/* Input Group */
+.input-group {
+  width: 100%;
+  margin-bottom: 15px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 1rem;
+  background: transparent;
+}
+
+/* Input Focus */
+.input-group input:focus {
+  border-color: #007bff;
+  outline: none;
+  /* box-shadow: inset 0 0 5px rgba(166, 175, 183, 0.5); */
+}
+
+/* Login Actions */
+.login-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Login Button */
+.login-button {
+  padding: 10px;
+  background: #007bff;
+  width: 50%;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-button:hover {
+  background: #0056b3;
+}
+
+/* Forgot Password */
+.forgot-password {
+  text-decoration: underline;
+  color: gray;
+  cursor: pointer;
+}
+
+/* Login Image */
+.login-image {
+  flex: 1;
+  background: url('../styles/jobseeker.jpeg') no-repeat center;
+  background-size: cover;
+  border-radius: 10px;
+}
+
+/* Register Section */
+.register-section-student {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 25px;
+  background-color: #007bff;
+  border-radius: 12px;
+  text-align: center;
+  color: white;
+  height: 270px;
+  flex: 1;
+}
+
+.part1-regiterbanner{
+  display: flex;
+  flex-direction: row;
+}
+
+.part2-regiterbanner{
+  border-top: solid 5px white;
+  width: 100%;
+}
+
+.part3-regiterbanner{
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+  
+}
+
+.part3-regiterbanner p{
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.part4-regiterbanner{
+  display: flex;
+  flex-direction: row;
+  gap: 50px;
+  margin-top: 20px;
+}
+
+
+.register-section-student h3 {
+  margin-bottom: 15px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: white;
+  
+}
+
+.adv-small{
+  background-color: #ccc;
+  width: 80px;
+  height: 80px;
+  border-radius: 20%;
+}
+
+/* Register Button */
+.register-button {
+  background: orange;
+  color: black;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 20px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-left: 20px;
+  
+}
+
+.register-button:hover {
+  background: orange;
+  color: black;
+  transform: scale(1.05);
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.3);
+}
+
+
+/* Add these to your existing login styles */
+
+.login-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.remember-me {
+  display: flex;
+  align-items: center;
+}
+
+.remember-me input[type="checkbox"] {
+  margin: 0;
+  margin-right: 8px;
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+.remember-me label {
+  font-size: 14px;
+  color: #555;
+  cursor: pointer;
+  user-select: none;
+}
+
+.forgot-password {
+  font-size: 14px;
+  color: #0066cc;
+  cursor: pointer;
+  margin: 0;
+  text-decoration: none;
+}
+
+.forgot-password:hover {
+  text-decoration: underline;
+}
+
+/* If you need to adjust the login button positioning */
+.login-actions {
+  margin-top: 10px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .login-options {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  
+  .forgot-password {
+    align-self: flex-end;
+  }
+}
+
+/* Responsive Styles */
+@media screen and (max-width: 900px) {
+  .student-login-container {
+      flex-direction: column;
+      height: auto;
+  }
+
+  .login-container {
+      flex-direction: column;
+      width: 80%;
+  }
+
+  .register-section {
+      width: 80%;
+  }
+
+  .login-image {
+      height: 200px;
+  }
+}
+
+@media (max-width: 786px){
+  .login-image{
+    display: none;
+  }
+  .login-container-student{
+    width: 80%;
+  }
+  .login-options{
+    flex-direction: column;
+    align-items: left;
+  }
+  .adv-small{
+    display: none;
+  }
+}

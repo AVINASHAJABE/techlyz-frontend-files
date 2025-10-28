@@ -1,0 +1,35 @@
+/* src/App.css */
+
+/* General Styling */
+body {
+  font-family: 'Inter', sans-serif !important;
+  margin: 0;
+  padding: 0;
+  background-color: rgb(67, 65, 65);
+}
+
+html{
+  scroll-behavior: smooth;
+}
+
+h3{
+  text-align: left;
+}
+
+/* CAROUSEL */
+.carousel img{
+  width: 100%;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+

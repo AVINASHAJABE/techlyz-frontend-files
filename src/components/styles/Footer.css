@@ -1,0 +1,260 @@
+.footer {
+    background-color: #13365a;
+    color: white;
+    
+    padding-bottom: 0px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  
+  .footer-container {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    /* max-width: 1200px; */
+    margin: 0 auto;
+    column-gap: 30px;
+    padding: 40px 0px;
+    margin-bottom: 14px;
+    padding-bottom: 20px;
+    position: relative;
+  }
+  .footer-second-container{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1d354d;
+    padding-left: 0px;
+
+  }
+
+  .footer-second-container ul {
+   display: flex;
+   flex-direction: row;
+   color: aliceblue;
+   gap: 18px;
+   padding-left: 0px;
+   list-style: none;
+   margin-left: 20px;
+   margin-top: 10px;
+   margin-bottom: 10px;
+   
+  }
+
+  .footer-second-container P{
+    margin-right: 20px;
+  }
+  
+  /* Left Section - Text */
+  .footer-text {
+    flex: 1;
+    max-width: 40%;
+    font-size: 16px;
+    line-height: 1.6;
+    text-align: justify;
+    word-spacing: -2px;
+    margin-left: 20px;
+    margin-right: 20px;
+  }
+  
+  /* Right Section - Links */
+  .footer-links {
+    flex: 3;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+  }
+  
+  /* Columns */
+  .column {
+    
+    flex: 1;
+    min-width: 150px;
+    /* text-align: justify; */
+  }
+  
+  .column h4 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    margin-top: 0px;
+    
+    padding-bottom: 5px;
+  }
+  
+  .column ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    
+  }
+  
+  .column ul li {
+   
+    margin: 8px 0;
+    cursor: pointer;
+    
+  }
+  
+  .column ul li a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s ease;
+  }
+  
+  .column ul li a:hover {
+    color: #1abc9c;
+  }
+
+  .footer-second-container ul li{
+    cursor: pointer;
+  }
+
+  .footer-second-container ul li a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s ease;
+  }
+
+  .footer-second-container ul li a:hover {
+    color: #1abc9c;
+  }
+
+  .separator {
+    color: orange;
+    font-weight: medium;
+  }
+
+  .csr{
+    width: 100px;
+    height: 30px;
+  }
+
+  .contact_us{
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    bottom: 70px;
+    right: 40px;
+  }
+
+    .sm_icons {
+      display: flex;
+      gap: 15px;
+    }
+  
+    .sm_icons .icon {
+      font-size: 24px;
+      /* Adjust icon size */
+      color: white;
+      /* Change color */
+      transition: color 0.3s ease;
+    }
+  
+    .sm_icons .icon:hover {  
+      color: #1abc9c; /* Hover effect */
+    }
+
+    .separator{
+      color: orange;
+    }
+
+    .contactusss{
+      display: none;
+      background-color: transparent;
+    }
+
+    .always-show {
+      
+      display: block;
+     
+     
+    }
+
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .footer {
+      flex-direction: column;
+      text-align: center;
+    }
+
+    .contact_us{
+      display: none;
+    }
+  
+    .footer-container {
+      flex-direction: column;
+      align-items: center;
+      width: 100vw;
+    }
+
+    .footer-second-container{
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .footer-second-container ul{
+      flex-direction: column;
+      align-items: center;
+      row-gap: 10px;
+      margin: 0px;
+    }
+  
+    .footer-text {
+      max-width: 100%;
+      margin-bottom: 20px;
+    }
+  
+    .footer-links {
+      flex-direction: column;
+      align-items: center;
+    }
+  
+    .column {
+      text-align: center;
+      width: 100%;
+      margin-bottom: 0px;
+    }
+
+    .footer-second-container{
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .footer-second-container p{
+      font-size: 15px;
+      margin-right: 5px;
+    }
+    .footer-second-container ul{
+      display: flex;
+      flex-direction: row;
+      gap: 5px;
+      margin-left: 7px;
+      font-size: 15px;
+    }
+    
+    .separator{
+      /* display: none; */
+    }
+
+    .contactusss{
+      display: unset;
+      background-color: transparent;
+      margin-bottom: 20px;
+    }
+
+    .show-list {
+      display: block;
+    }
+  
+    .hide-list {
+      display: none;
+    }
+    
+  }
+
+
+  

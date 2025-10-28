@@ -1,0 +1,38 @@
+.container-datascience {
+    max-width: 800px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+}
+.section-datascience {
+    margin-bottom: 20px;
+}
+.section-datascience h2 {
+    color: #333;
+}
+.section-datascience ul {
+    list-style-type: none;
+    padding: 0;
+}
+.section-datascience ul li {
+    background: #e0f7fa;
+    margin: 5px 0;
+    padding: 10px;
+    border-radius: 5px;
+}
+.salary-table-datascience {
+    width: 100%;
+    border-collapse: collapse;
+}
+.salary-table-datascience th, .salary-table-datascience td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: left;
+}
+.salary-table-datascience th {
+    background: #00796b;
+    color: white;
+}

@@ -1,0 +1,39 @@
+.container-itcs {
+    max-width: 800px;
+    margin: auto;
+    margin-top: 20px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+}
+.section-itcs {
+    margin-bottom: 20px;
+}
+.section-itcs h2 {
+    color: #333;
+}
+.section-itcs ul {
+    list-style-type: none;
+    padding: 0;
+}
+.section-itcs ul li {
+    background: #e0f7fa;
+    margin: 5px 0;
+    padding: 10px;
+    border-radius: 5px;
+}
+.table-itcs {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+.table-itcs th, .table-itcs td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+}
+.table-itcs th {
+    background-color: #007bff;
+    color: white;
+}
